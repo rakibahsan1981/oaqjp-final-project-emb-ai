@@ -1,4 +1,4 @@
-# Emotion Detection for Customer Feedback
+# oaqjp-final-project-emb-ai
 
 ## Project Overview
 This project is an AI-based Emotion Detection application built for an
